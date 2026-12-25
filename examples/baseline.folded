@@ -1,0 +1,6 @@
+# Baseline folded stack profile (1000 total samples)
+main;router;parseQuery 120
+main;router;authMiddleware;verifyJwt 180
+main;router;handler;queryDb;scanIndex 300
+main;router;handler;serializeJson 250
+main;router;handler;compressGzip 150

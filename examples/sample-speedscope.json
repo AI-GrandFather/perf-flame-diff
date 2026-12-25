@@ -1,0 +1,118 @@
+{
+  "$schema": "https://www.speedscope.app/file-format-schema.json",
+  "version": "0.0.1",
+  "name": "api-benchmark",
+  "shared": {
+    "frames": [
+      {
+        "name": "main",
+        "file": "src/index.mjs",
+        "line": 1,
+        "col": 1
+      },
+      {
+        "name": "loadCatalog",
+        "file": "src/catalog.mjs",
+        "line": 20,
+        "col": 1
+      },
+      {
+        "name": "parseCsv",
+        "file": "src/csv.mjs",
+        "line": 44,
+        "col": 1
+      },
+      {
+        "name": "buildIndex",
+        "file": "src/index-builder.mjs",
+        "line": 11,
+        "col": 1
+      }
+    ]
+  },
+  "profiles": [
+    {
+      "type": "sampled",
+      "name": "sampled-run",
+      "unit": "milliseconds",
+      "startValue": 0,
+      "endValue": 100,
+      "samples": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "weights": [
+        25,
+        35,
+        30,
+        10
+      ]
+    },
+    {
+      "type": "evented",
+      "name": "evented-run",
+      "unit": "milliseconds",
+      "startValue": 0,
+      "endValue": 80,
+      "events": [
+        {
+          "type": "O",
+          "at": 0,
+          "frame": 0
+        },
+        {
+          "type": "O",
+          "at": 5,
+          "frame": 1
+        },
+        {
+          "type": "O",
+          "at": 15,
+          "frame": 2
+        },
+        {
+          "type": "C",
+          "at": 55,
+          "frame": 2
+        },
+        {
+          "type": "O",
+          "at": 55,
+          "frame": 3
+        },
+        {
+          "type": "C",
+          "at": 75,
+          "frame": 3
+        },
+        {
+          "type": "C",
+          "at": 75,
+          "frame": 1
+        },
+        {
+          "type": "C",
+          "at": 80,
+          "frame": 0
+        }
+      ]
+    }
+  ]
+}

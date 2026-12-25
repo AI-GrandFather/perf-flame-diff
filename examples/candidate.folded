@@ -1,0 +1,7 @@
+# Candidate folded stack profile (2000 total samples — 2x longer run)
+main;router;parseQuery 240
+main;router;authMiddleware;verifyJwt 360
+main;router;handler;queryDb;scanIndex 320
+main;router;handler;queryDb;fullTableScan 480
+main;router;handler;serializeJson 500
+main;router;handler;compressGzip 100

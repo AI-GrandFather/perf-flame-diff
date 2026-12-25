@@ -1,0 +1,39 @@
+{
+  "name": "perf-flame-diff",
+  "version": "1.0.0",
+  "description": "Zero-dependency differential flamegraph generator, multi-format CPU profiler parser (V8 .cpuprofile, folded stacks, Speedscope), and CI performance regression gate.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "perf-flame-diff": "./bin/perf-flame-diff.mjs"
+  },
+  "scripts": {
+    "test": "node test/run.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "flamegraph",
+    "profiling",
+    "performance",
+    "cpuprofile",
+    "benchmarking",
+    "v8",
+    "devtools",
+    "observability",
+    "nodejs",
+    "zero-dependency"
+  ],
+  "author": "Mian Muhammad Athar",
+  "license": "MIT",
+  "homepage": "https://atharbuilds.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AI-GrandFather/perf-flame-diff.git"
+  },
+  "dependencies": {}
+}

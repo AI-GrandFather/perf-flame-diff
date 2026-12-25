@@ -1,0 +1,161 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "callFrame": {
+        "functionName": "(root)",
+        "scriptId": "0",
+        "url": "",
+        "lineNumber": -1,
+        "columnNumber": -1
+      },
+      "hitCount": 0,
+      "children": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": 2,
+      "callFrame": {
+        "functionName": "(idle)",
+        "scriptId": "0",
+        "url": "",
+        "lineNumber": -1,
+        "columnNumber": -1
+      },
+      "hitCount": 2,
+      "children": []
+    },
+    {
+      "id": 3,
+      "callFrame": {
+        "functionName": "handleHttpRequest",
+        "scriptId": "1",
+        "url": "file:///app/src/server.mjs",
+        "lineNumber": 41,
+        "columnNumber": 0
+      },
+      "hitCount": 1,
+      "children": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 4,
+      "callFrame": {
+        "functionName": "parseJsonBody",
+        "scriptId": "2",
+        "url": "file:///app/src/parser.mjs",
+        "lineNumber": 12,
+        "columnNumber": 0
+      },
+      "hitCount": 4,
+      "children": []
+    },
+    {
+      "id": 5,
+      "callFrame": {
+        "functionName": "validatePayload",
+        "scriptId": "3",
+        "url": "file:///app/src/validator.mjs",
+        "lineNumber": 28,
+        "columnNumber": 0
+      },
+      "hitCount": 2,
+      "children": [
+        7
+      ]
+    },
+    {
+      "id": 6,
+      "callFrame": {
+        "functionName": "gzipResponse",
+        "scriptId": "4",
+        "url": "file:///app/src/compress.mjs",
+        "lineNumber": 19,
+        "columnNumber": 0
+      },
+      "hitCount": 6,
+      "children": [
+        8
+      ]
+    },
+    {
+      "id": 7,
+      "callFrame": {
+        "functionName": "checkSchemaField",
+        "scriptId": "3",
+        "url": "file:///app/src/validator.mjs",
+        "lineNumber": 63,
+        "columnNumber": 0
+      },
+      "hitCount": 3,
+      "children": []
+    },
+    {
+      "id": 8,
+      "callFrame": {
+        "functionName": "legacyFlushBuffer",
+        "scriptId": "4",
+        "url": "file:///app/src/compress.mjs",
+        "lineNumber": 88,
+        "columnNumber": 0
+      },
+      "hitCount": 4,
+      "children": []
+    }
+  ],
+  "startTime": 1000000,
+  "endTime": 1220000,
+  "samples": [
+    2,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    7,
+    7,
+    7,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    8,
+    8,
+    8,
+    8,
+    2
+  ],
+  "timeDeltas": [
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000
+  ]
+}

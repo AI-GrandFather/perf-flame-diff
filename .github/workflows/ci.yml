@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Use Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+      - name: Run test suite
+        run: npm test
+      - name: CLI smoke check
+        run: |
+          node bin/perf-flame-diff.mjs summary examples/baseline.cpuprofile
+          node bin/perf-flame-diff.mjs diff examples/baseline.cpuprofile examples/candidate-regressed.cpuprofile --format md
+          node bin/perf-flame-diff.mjs report examples/baseline.cpuprofile examples/candidate-regressed.cpuprofile --out /tmp/flame-diff.html
+          test -s /tmp/flame-diff.html
