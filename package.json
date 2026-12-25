@@ -1,6 +1,6 @@
 {
   "name": "perf-flame-diff",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Zero-dependency differential flamegraph generator, multi-format CPU profiler parser (V8 .cpuprofile, folded stacks, Speedscope), and CI performance regression gate.",
   "type": "module",
   "main": "./src/index.mjs",
@@ -38,5 +38,13 @@
   "dependencies": {},
   "bugs": {
     "url": "https://github.com/AI-GrandFather/perf-flame-diff/issues"
-  }
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ]
 }

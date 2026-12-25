@@ -20,7 +20,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 async function getVersion() {
   const pkgPath = resolve(__dirname, "..", "package.json");
   const pkg = JSON.parse(await fsReadFile(pkgPath, "utf8"));
-  return pkg.version || "1.0.0";
+  return pkg.version || "1.1.0";
 }
 
 function printHelp() {

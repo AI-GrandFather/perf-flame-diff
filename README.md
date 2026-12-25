@@ -9,6 +9,16 @@ Zero-dependency differential CPU flamegraph generator, multi-format profile pars
 
 Compare two CPU profiles from **V8 / Chrome / Node.js (`.cpuprofile`)**, **collapsed/folded stacks** (`perf`, `async-profiler`, `py-spy`, `cargo-flamegraph`), or **Speedscope JSON** (`sampled` and `evented`) — even when total sample counts differ.
 
+![Terminal demo of perf-flame-diff](docs/demo.svg)
+
+Run it without cloning or installing (Node.js 20 or newer):
+
+```bash
+npx github:AI-GrandFather/perf-flame-diff diff baseline.cpuprofile candidate-regressed.cpuprofile
+```
+
+[What changed in the latest version](CHANGELOG.md)
+
 ## Features
 
 - **Multi-format auto-detection**: Parses V8 `.cpuprofile`, Brendan Gregg folded stacks, and Speedscope JSON into a unified recursion-safe `ProfileTree`.
