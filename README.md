@@ -1,5 +1,10 @@
 # perf-flame-diff
 
+[![CI](https://github.com/AI-GrandFather/perf-flame-diff/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/perf-flame-diff/actions/workflows/ci.yml)
+[![Node](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen)](https://nodejs.org/)
+[![Dependencies](https://img.shields.io/badge/dependencies-0-blue)](./package.json)
+[![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](./LICENSE)
+
 Zero-dependency differential CPU flamegraph generator, multi-format profile parser, and CI performance regression gate for Node.js (20+).
 
 Compare two CPU profiles from **V8 / Chrome / Node.js (`.cpuprofile`)**, **collapsed/folded stacks** (`perf`, `async-profiler`, `py-spy`, `cargo-flamegraph`), or **Speedscope JSON** (`sampled` and `evented`) — even when total sample counts differ.

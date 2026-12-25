@@ -28,12 +28,15 @@
     "nodejs",
     "zero-dependency"
   ],
-  "author": "Mian Muhammad Athar",
+  "author": "Mian Muhammad Athar <athar@atharbuilds.com> (https://atharbuilds.com)",
   "license": "MIT",
-  "homepage": "https://atharbuilds.com",
+  "homepage": "https://github.com/AI-GrandFather/perf-flame-diff#readme",
   "repository": {
     "type": "git",
     "url": "https://github.com/AI-GrandFather/perf-flame-diff.git"
   },
-  "dependencies": {}
+  "dependencies": {},
+  "bugs": {
+    "url": "https://github.com/AI-GrandFather/perf-flame-diff/issues"
+  }
 }
