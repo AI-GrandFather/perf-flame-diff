@@ -8,7 +8,7 @@
     ".": "./src/index.mjs"
   },
   "bin": {
-    "perf-flame-diff": "./bin/perf-flame-diff.mjs"
+    "perf-flame-diff": "bin/perf-flame-diff.mjs"
   },
   "scripts": {
     "test": "node test/run.mjs"
@@ -33,7 +33,7 @@
   "homepage": "https://github.com/AI-GrandFather/perf-flame-diff#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/AI-GrandFather/perf-flame-diff.git"
+    "url": "git+https://github.com/AI-GrandFather/perf-flame-diff.git"
   },
   "dependencies": {},
   "bugs": {
